@@ -1,6 +1,7 @@
 # 0.2.0
 - Added resizing of Kerbals.
 - Added resizing of internal spaces.
+- Added VABOrganizer bulkhead sizes for 17.6m, 24m, 32m and 48m diameters.
 # 0.1.1
 - Added Time To Build compatibility.
 # 0.1.0
