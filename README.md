@@ -6,7 +6,8 @@ This mod is not intended to affect mass fractions or do any rebalancing whatsoev
 
 ## Dependencies
 
-- [ModuleManager (4.2.3)](https://github.com/sarbian/ModuleManager)
+- [ModuleManager (4.4.1)](https://github.com/sarbian/ModuleManager)
+- [Part Patch Utils (1.1.0)](https://github.com/CharleRoger/PartPatchUtils)
 
 ## Compatibility
 
