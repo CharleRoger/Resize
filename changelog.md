@@ -1,6 +1,7 @@
 # 0.2.0
 - Added resizing of Kerbals.
 - Added resizing of internal spaces.
+- Added resizing of procedural fairings.
 - Added VABOrganizer bulkhead sizes for 17.6m, 24m, 32m and 48m diameters.
 - Improved handling of Bluedog Design Bureau parts.
 - Improved handling of module changes in a B9PartSwitch.
