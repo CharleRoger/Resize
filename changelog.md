@@ -1,5 +1,6 @@
 # 0.2.0
 - Added resizing of Kerbals.
+- Added resizing of internal spaces.
 # 0.1.1
 - Added Time To Build compatibility.
 # 0.1.0
