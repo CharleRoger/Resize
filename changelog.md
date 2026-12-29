@@ -4,6 +4,7 @@
 - Added resizing of procedural fairings.
 - Added resizing of ModuleSimpleAdjustableFairing.
 - Added VABOrganizer bulkhead sizes for 17.6m, 24m, 32m and 48m diameters.
+- Added configurable `ResizeConfig` node (see `resize-config.cfg`)
 - Improved handling of Bluedog Design Bureau parts.
 - Improved handling of module changes in a B9PartSwitch.
 - Fixed mass scaling not respecting crew mass on parts with crew capacity (makes Part Patch Utils 1.1.0+ a hard dependency)
